@@ -83,7 +83,7 @@
         <log4j.version>2.11.1</log4j.version>
         <hamcrest.version>2.2</hamcrest.version>
         <valid4j.version>1.1</valid4j.version>
-        <fasterxml.jackson-core.version>2.9.10</fasterxml.jackson-core.version>
+        <fasterxml.jackson-core.version>2.18.11</fasterxml.jackson-core.version>
         <fasterxml.jackson-databind.version>2.9.10.1</fasterxml.jackson-databind.version>
         <fasterxml.jackson-dataformat.version>2.9.10</fasterxml.jackson-dataformat.version>
         <fasterxml.jackson-annotations.version>2.9.10</fasterxml.jackson-annotations.version>
